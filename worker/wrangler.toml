@@ -1,0 +1,10 @@
+name = "lastcoinstanding-api"
+main = "index.js"
+compatibility_date = "2025-04-01"
+[triggers]
+crons = ["0 0 * * *"]
+[[d1_databases]]
+binding = "DB"
+database_name = "lastcoinstanding"
+database_id = "REPLACE_WITH_D1_DATABASE_ID"
+# Attach this Worker to your Pages custom domain using a route: your-domain.example/api/*
